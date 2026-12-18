@@ -188,20 +188,20 @@ Ext.define("SYNO.SDS.App_Mover.MainWindow", {
             '    </div>',
             '    <div class="am-list am-list-move"></div>',
             '    <div class="am-notes am-notes-move"></div>',
-            '    <div class="am-actions"><button type="button" class="am-primary am-go-move" disabled>Move</button></div>',
+            '    <div class="am-actions"><button type="button" class="am-primary am-go-move" disabled>Start</button></div>',
             '  </div>',
             '  <div class="am-panel am-panel-backup">',
             '    <div class="am-list am-list-backup"></div>',
             '    <div class="am-notes am-notes-backup"></div>',
             '    <div class="am-actions">',
-            '      <button type="button" class="am-schedule" disabled>Schedule\u2026</button>',
-            '      <button type="button" class="am-primary am-go-backup" disabled>Back up</button>',
+            '      <button type="button" class="am-schedule" disabled>Schedule</button>',
+            '      <button type="button" class="am-primary am-go-backup" disabled>Start</button>',
             '    </div>',
             '  </div>',
             '  <div class="am-panel am-panel-restore">',
             '    <div class="am-list am-list-restore"></div>',
             '    <div class="am-notes am-notes-restore"></div>',
-            '    <div class="am-actions"><button type="button" class="am-primary am-go-restore" disabled>Restore</button></div>',
+            '    <div class="am-actions"><button type="button" class="am-primary am-go-restore" disabled>Start</button></div>',
             '  </div>',
             '  <div class="am-progress">',
             '    <div class="am-progress-head"><span class="am-spinner"></span><span class="am-progress-title"></span></div>',
@@ -1022,7 +1022,7 @@ Ext.define("SYNO.SDS.App_Mover.MainWindow", {
                 extra = ["DSM services that use the database are stopped while it is copied."];
             }
         } else if (mode === "backup") {
-            title = "Back up " + this.plural(ids.length, "app", "apps") + "?";
+            title = "Backup " + this.plural(ids.length, "app", "apps") + "?";
             extra.push("Apps are stopped while they are backed up, and started again afterwards.");
         } else {
             title = "Restore " + this.plural(ids.length, "app", "apps") + "?";
