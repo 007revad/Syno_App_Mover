@@ -1,3 +1,6 @@
+v1.1.6
+- Bug fix for not restoring files into their correct folder. Issue https://github.com/007revad/Synology_app_mover/issues/253
+
 v1.1.5
 - Changed to update /volumeN backup path in config file if the shared folder has been moved to a different volume.
 
